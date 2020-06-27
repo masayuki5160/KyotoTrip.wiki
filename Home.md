@@ -7,7 +7,7 @@ Welcome to the KyotoTrip wiki!
 1. Get session using the command below.
 
 ```
-fastlane spaceauth -u masayuki5160@gmail.com
+fastlane spaceauth -u [Id for app store connect]
 ```
 
 2. Update **FASTLANE_SESSION** in GitHub secrets.
